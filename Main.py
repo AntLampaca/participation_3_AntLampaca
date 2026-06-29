@@ -22,3 +22,18 @@ class Die:
         Prints a random number between 1 and the number of sides (the number of sides corresponds to the number on the die)
         """
         print(random.randint(1, self.sides))
+
+print("Rolling a 6 sided die 10 times:")
+die6 = Die()
+for _ in range(10):
+    die6.roll_die()
+
+print("Rolling a 10 sided die 10 times:")
+die10 = Die(10)
+for _ in range(10):
+    die10.roll_die()
+
+print("Rolling a 20 sided die 10 times:")
+die20 = Die(20)
+for _ in range(10):
+    die20.roll_die()
