@@ -23,16 +23,19 @@ class Die:
         """
         print(random.randint(1, self.sides))
 
+#create a 6 sided die and roll it 10 times
 print("Rolling a 6 sided die 10 times:")
 die6 = Die()
 for _ in range(10):
     die6.roll_die()
 
+#create a 10 sided die and roll it 10 times
 print("Rolling a 10 sided die 10 times:")
 die10 = Die(10)
 for _ in range(10):
     die10.roll_die()
 
+#create a 20 sided die and roll it 10 times
 print("Rolling a 20 sided die 10 times:")
 die20 = Die(20)
 for _ in range(10):
